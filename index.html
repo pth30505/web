@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Satbayev News</title>
+
+    <style>
+        .news {
+            display: grid;
+            gap: 16px;
+        }
+
+        article {
+            background-color: teal;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .news {
+                grid-template-columns: repeat(3,1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Satbayev News</h1>
+
+    <main class="news">
+        <article>News 1</article>
+        <article>News 2</article>
+        <article>News 3</article>
+        <article>News 4</article>
+        <article>News 5</article>
+        <article>News 6</article>
+    </main>
+
+</body>
+</html>

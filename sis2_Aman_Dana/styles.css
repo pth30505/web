@@ -1,0 +1,147 @@
+:root{
+    --primary: hsl(225, 65%, 40%);
+    --accent: hsl(266, 70%, 45%);
+}
+
+* { box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: hsl(225, 65%, 97%);
+    color: hsl(225, 65%, 16%);
+    line-height: 1.6;
+}
+
+header {
+    padding: 25px 20px;
+    background: var(--primary);
+    color: hsl(225, 65%, 97%);
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.art-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    padding: 25px 10px;
+    background: hsl(266, 70%, 94%);
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+h2 {
+    color: var(--primary);
+}
+
+.plant {
+    position: relative;
+    width: 280px;
+    height: 330px;
+}
+
+
+.stem {
+    position: absolute;
+    left: 136px;
+    top: 55px;
+    width: 8px;
+    height: 155px;
+    background: var(--primary);
+    border-radius: 8px;
+}
+
+.leaf {
+    position: absolute;
+    width: 65px;
+    height: 32px;
+    background: var(--accent);
+    border-radius: 70% 0 70% 0;
+}
+
+
+.leaf-one {
+    left: 77px;
+    top: 85px;
+    transform: rotate(35deg);
+}
+
+.leaf-two {
+    left: 138px;
+    top: 65px;
+    transform: rotate(-25deg);
+}
+
+
+.leaf-three {
+    left: 77px;
+    top: 140px;
+    transform: rotate(35deg);
+    background: var(--primary);
+}
+
+.leaf-four {
+    left: 138px;
+    top: 120px;
+    transform: rotate(-25deg);
+    background: var(--primary);
+}
+
+.pot {
+    position: absolute;
+    left: 90px;
+    top: 205px;
+    width: 100px;
+    height: 85px;
+    background: var(--accent);
+    border-radius: 5px 5px 25px 25px;
+}
+
+.pot-rim {
+    position: absolute;
+    left: 80px;
+    top: 195px;
+    width: 120px;
+    height: 20px;
+    background: hsl(266, 70%, 32%);
+    border-radius: 8px;
+
+}
+
+
+.shelf {
+    position: absolute;
+    left: 40px;
+    top: 290px;
+    width: 200px;
+    height: 12px;
+    background: var(--primary);
+    border-radius: 5px;
+}
+
+.caption {
+    max-width: 450px;
+    padding: 0 10px;
+
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}

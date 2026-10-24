@@ -1,0 +1,75 @@
+:root { 
+    --primary: hsl(225, 65%, 40%); 
+    --accent: hsl(266, 70%, 45%); }
+* { 
+    box-sizing: border-box; 
+}
+body { 
+    margin: 0; 
+    font-family: Arial, 
+    sans-serif; background: 
+    hsl(225, 65%, 97%); 
+    color: hsl(225, 65%, 16%); 
+    line-height: 1.6; 
+}
+header { 
+    padding: 30px 20px; 
+    background: var(--primary); 
+    color: white; 
+    text-align: center; 
+}
+header h1 { 
+    margin: 0; 
+    font-size: 36px; 
+}
+main { 
+    padding: 30px 20px; 
+}
+.business-card { 
+    max-width: 550px; 
+    margin: auto; 
+    padding: 30px; 
+    background: white; 
+    border: 2px solid var(--primary); 
+    border-radius: 20px; 
+    text-align: center; 
+}
+.business-card img { 
+    width: 180px; 
+    height: 180px; 
+    border-radius: 50%; 
+}
+h2, h3 { 
+    color: var(--primary); 
+}
+ul { 
+    padding-left: 25px; 
+    text-align: left; }
+.contact { 
+    margin-top: 25px; 
+    padding-top: 15px; 
+    border-top: 2px 
+    solid var(--accent); 
+}
+a { 
+    color: var(--accent); 
+    overflow-wrap: anywhere; 
+}
+.button { 
+    display: inline-block; 
+    margin-top: 15px; 
+    padding: 12px 25px; 
+    background: var(--primary); 
+    color: white; 
+    border-radius: 10px; 
+    text-decoration: none; }
+.button:hover { 
+    background: var(--accent); 
+}
+
+footer { 
+    padding: 20px; 
+    text-align: center; 
+    font-size: 14px; 
+    overflow-wrap: anywhere; 
+}

@@ -1,0 +1,16 @@
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+}
+.card {
+    background: #4cbd5b;
+    border: 1px solid #1b78dc;
+    padding: 1rem;
+}
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+ }
+}
