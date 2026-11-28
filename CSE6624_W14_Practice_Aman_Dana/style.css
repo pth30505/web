@@ -1,0 +1,25 @@
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+a {
+    color: darkblue;
+}
+
+button {
+    padding: 10px;
+    background-color: darkblue;
+    color: white;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #dd6b20;
+    outline-offset: 2px;
+}

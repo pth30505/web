@@ -1,0 +1,61 @@
+[
+    {
+       "id": 1,
+        "name": "Monstera Deliciosa",
+        "category": "indoor",
+        "price": 8500,
+        "image": "images/monstera.jpg",
+        "alt": "Monstera with large green split leaves in a pot",
+        "description": "A tropical plant with beautiful split leaves."
+    },
+
+    {
+        "id": 2,
+        "name": "Lavender",
+        "category": "balcony",
+        "price": 4500,
+        "image": "images/lavender.jpg",
+        "alt": "Purple lavender flowers growing in a pot",
+        "description": "Fragrant purple flowers for sunny balconies."
+    },
+
+    {
+        "id": 3,
+        "name": "Snake Plant",
+        "category": "indoor",
+        "price": 6500,
+        "image": "images/snake.jpg",
+        "alt": "Snake plant with tall upright green leaves",
+        "description": "An elegant and easy-to-care-for indoor plant."
+    },
+
+    {
+        "id": 4,
+        "name": "Olive Tree",
+        "category": "balcony",
+        "price": 15000,
+        "image": "images/olive.jpg",
+        "alt": "Small olive tree growing in a decorative planter",
+        "description": "Mediterranean greenery for bright balconies."
+    },
+
+    {
+        "id": 5,
+        "name": "Ceramic Planter",
+        "category": "pots",
+        "price": 5500,
+        "image": "images/ceramic.jpg",
+        "alt": "Minimalist ceramic planter",
+        "description": "A minimal ceramic pot for modern homes."
+    },
+
+    {
+        "id": 6,
+        "name": "Terracotta Pot",
+        "category": "pots",
+        "price": 4000,
+        "image": "images/terracotta.jpg",
+        "alt": "Traditional orange terracotta clay pot",
+        "description": "A classic natural clay planter."
+    }
+]

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter and List</title>
+</head>
+
+<body>
+    <h1>Counter</h1>
+    <p>Count: <span id="count">0</span></p>
+    <button id="inc" type="button">+1</button>
+    <h2>Items</h2>
+    <form id="form">
+        <input id="item" type="text" placeholder="Add an item...">
+        <button type="submit">Add</button>
+    </form>
+    <ul id="list"></ul>
+    <button id="clear" type="button">Clear All</button>
+    <script>
+        const countEl = document.getElementById("count");
+        document.getElementById("inc").addEventListener("click", function () {
+        countEl.textContent = String(Number(countEl.textContent) + 1);
+        });
+        const form = document.getElementById("form");
+        const item = document.getElementById("item");
+        const list = document.getElementById("list");
+        form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const text = item.value.trim();
+        if (!text) return;
+        const li = document.createElement("li");
+        li.textContent = text;
+        list.appendChild(li);
+        item.value = "";
+        item.focus();
+        });
+        document.getElementById("clear").addEventListener("click", function () {
+        list.innerHTML = "";
+        });
+    </script>
+</body>
+</html>

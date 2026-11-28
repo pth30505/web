@@ -1,0 +1,10 @@
+- [ ] 2–3 HTML pages with working nav
+- [ ] Semantic landmarks
+- [ ] External CSS
+- [ ] Flex and/or Grid
+- [ ] Media query
+- [ ] Form or table
+- [ ] Image alt texts
+- [ ] README with name/group/how to open
+- [ ] No React/Node
+- [ ] I can explain my CSS layout choice

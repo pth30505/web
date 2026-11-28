@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    width: 120px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+pre, p {
+    font-size: 18px;
+}

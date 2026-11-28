@@ -1,0 +1,19 @@
+[
+    {
+        "id": 1,
+        "title": "Library",
+        "blurb": "Quiet floors on exam week."
+    },
+
+    {
+        "id": 2,
+        "title": "Cafeteria",
+        "blurb": "Try the tea after lab."
+    },
+
+    {
+        "id": 3,
+        "title": "GUK714",
+        "blurb": "CSE6624 Saturday home."
+    }
+]

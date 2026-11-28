@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Contact - Aman Dana</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8f5e9;
+            color: #1b3d20;
+            padding: 20px;
+        }
+
+        main {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #555;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background: #27632a;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible,
+        a:focus-visible {
+            outline: 3px solid orange;
+            outline-offset: 3px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .skip-link {
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main" class="skip-link">
+        Skip to main content
+    </a>
+    <main id="main">
+        <h1>Plant Contact Form</h1>
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzhG1ZphsGY2Ab-UI0lfVvWGJyotQHKOzvfIyJsQAHnQ&s=10"
+            alt="Green plant illustration"
+            width="300"
+            height="150"
+            style="max-width:100%;height:auto;"
+        >
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" required>
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" required>
+            <label for="message">Your Message:</label>
+            <textarea id="message" required></textarea>
+            <button type="submit">
+                Send Message
+            </button>
+        </form>
+        <p id="status" role="status"></p>
+    </main>
+    <footer>
+        Student: Aman Dana
+    </footer>
+    <script>
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("status").textContent =
+                "Message submitted successfully!";
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Places</title>
+</head>
+
+<body>
+    <h1>My Places</h1>
+    <ul id="list"></ul>
+    <script>
+        async function load() {
+            const list = document.getElementById("list");
+            try {
+                const res = await fetch("./data.json");
+                if (!res.ok) {
+                    throw new Error("HTTP " + res.status);
+                }
+                const items = await res.json();
+                list.innerHTML = "";
+                for (const item of items) {
+                    const li = document.createElement("li");
+                    li.innerHTML = "<strong>" + item.title +
+                    "</strong> - " + item.blurb;
+                    list.appendChild(li);
+                }
+            } catch (err) {
+                list.textContent = "Could not load data.json - use Live Server. " + err.message;
+                console.error(err);
+            }
+        }
+        load();
+    </script>
+</body>
+</html

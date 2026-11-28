@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Quiz - Aman Dana</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8f5e9;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .quiz {
+            background: white;
+            padding: 25px;
+            max-width: 450px;
+            margin: auto;
+            border-radius: 12px;
+        }
+
+        button {
+            padding: 12px;
+            margin: 6px;
+            background: #388e3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+
+        .watermark {
+            margin-top: 30px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="quiz">
+        <h1>Plant Quiz</h1>
+        <p id="progress"></p>
+        <h2 id="question"></h2>
+        <div id="answers"></div>
+        <p id="result"></p>
+        <p id="score"></p>
+        <button onclick="resetQuiz()">Play Again</button>
+    </div>
+    <p class="watermark">Aman Dana</p>
+    <script>
+        const questions = [
+            {
+                q: "What do plants need for photosynthesis?",
+                a: ["Sunlight", "Plastic", "Sand"],
+                correct: 0
+            },
+            {
+                q: "Which part absorbs water?",
+                a: ["Flower", "Roots", "Leaves"],
+                correct: 1
+            },
+            {
+                q: "What gas do plants absorb?",
+                a: ["Oxygen", "Helium", "Carbon dioxide"],
+                correct: 2
+            },
+            {
+                q: "Which part makes seeds?",
+                a: ["Flower", "Root", "Stem"],
+                correct: 0
+            },
+            {
+                q: "What color is chlorophyll?",
+                a: ["Red", "Green", "Blue"],
+                correct: 1
+            }
+        ];
+        let current = 0;
+        let score = 0;
+        function showQuestion() {
+            document.getElementById("result").textContent = "";
+            document.getElementById("answers").innerHTML = "";
+            if (current == questions.length) {
+                document.getElementById("question").textContent =
+                    "Quiz Finished!";
+                document.getElementById("progress").textContent =
+                    "Completed: 5/5";
+                return;
+            }
+            document.getElementById("progress").textContent =
+                "Question " + (current + 1) + " of 5";
+            document.getElementById("question").textContent =
+                questions[current].q;
+            for (let i = 0; i < 3; i++) {
+                let btn = document.createElement("button");
+                btn.textContent = questions[current].a[i];
+                btn.onclick = function() {
+                    checkAnswer(i);
+                };
+                document.getElementById("answers").appendChild(btn);
+            }
+        }
+        function checkAnswer(i) {
+            if (i == questions[current].correct) {
+                score++;
+                document.getElementById("result").textContent =
+                    "Correct!";
+            } else {
+                document.getElementById("result").textContent =
+                    "Wrong answer!";
+            }
+            document.getElementById("score").textContent =
+                "Score: " + score;
+            current++;
+            document.getElementById("answers").innerHTML = "";
+            let next = document.createElement("button");
+            next.textContent = "Next";
+            next.onclick = showQuestion;
+            document.getElementById("answers").appendChild(next);
+        }
+        function resetQuiz() {
+            current = 0;
+            score = 0;
+            document.getElementById("score").textContent = "Score: 0";
+            showQuestion();
+        }
+        resetQuiz();
+    </script>
+</body>
+</html>
